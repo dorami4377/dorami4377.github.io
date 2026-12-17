@@ -83,7 +83,7 @@
           "type": "about",
           "props": {
             "title": "About",
-            "text": "Hi! I'm dorami4377. Tell readers who you are and why you write.",
+            "text": "Hi! I'm dorami4377. I’m a student who pours imagination and emotions into writing,, with a little help from AI ..",
             "image": ""
           }
         }
@@ -197,6 +197,6 @@
   },
   "images": {},
   "createdAt": "2026-09-11T08:05:50.204Z",
-  "updatedAt": "2026-10-25T15:06:01.884Z",
-  "lastPublishedCommit": "0ddbea52b3aeea700bfa8a99a1721a0067320c11"
+  "updatedAt": "2026-12-17T01:38:37.825Z",
+  "lastPublishedCommit": "f52edd56f891eec348e1791ac37399eb76c51fab"
 }
